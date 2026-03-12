@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HIMA Informatika – Universitas Siliwangi</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="hmif.css" />
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+<div class="nav-logo">
+    <img src="/assets/logo himpunan.jpg" alt="Logo HIMA Informatika" style="width:44px;height:44px;border-radius:50%;object-fit:cover;"
+        onerror="this.style.display='none';this.parentElement.innerText='HI';" />
+</div>
+                <div class="nav-name">
+                    HIMA Informatika
+                    <span>Universitas Siliwangi</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#visi-misi">Visi & Misi</a>
+                <a href="#struktur">Struktur</a>
+                <a href="#proker">Proker</a>
+                <a href="#prestasi">Prestasi</a>
+                <a href="#bergabung">Bergabung</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#bergabung" class="btn btn-outline" style="padding:8px 20px;font-size:.82rem;">Daftar
+                    Anggota</a>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#visi-misi" onclick="closeMenu()">Visi & Misi</a>
+            <a href="#struktur" onclick="closeMenu()">Struktur Organisasi</a>
+            <a href="#proker" onclick="closeMenu()">Program Kerja</a>
+            <a href="#prestasi" onclick="closeMenu()">Prestasi</a>
+            <a href="#bergabung" onclick="closeMenu()">Bergabung</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-eyebrow">Himpunan Mahasiswa Aktif 2025/2026</div>
+                    <h1>
+                        Bersama Membangun<br />
+                        <em>Generasi Digital</em><br />
+                        yang Unggul
+                    </h1>
+                    <p class="hero-sub">
+                        HIMA Informatika Universitas Siliwangi adalah wadah pengembangan diri mahasiswa
+                        Informatika yang berfokus pada kolaborasi, inovasi, dan kontribusi nyata bagi masyarakat.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#proker" class="btn btn-primary">Lihat Program Kerja</a>
+                        <a href="#bergabung" class="btn btn-outline"
+                            style="color:#fff;border-color:rgba(255,255,255,.4);">Bergabung Sekarang</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">350+</div>
+                            <div class="stat-label">Anggota Aktif</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Program Kerja</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Prestasi</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div style="position:relative;display:flex;align-items:center;justify-content:center;">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="hero-emblem">
+                            <div class="emblem-icon">💻</div>
+                            <div class="emblem-text">HIMA IF</div>
+                            <div class="emblem-sub">UNSIL · EST. 2003</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="visi-misi" id="visi-misi">
+        <div class="container">
+            <div class="section-label">Identitas Organisasi</div>
+            <h2 class="section-title">Visi & <em>Misi</em> Kami</h2>
+            <div class="vm-grid">
+                <div class="vm-card fade-up">
+                    <div class="vm-icon">🎯</div>
+                    <h3>Visi</h3>
+                    <p>
+                        Menjadikan HIMA Informatika Universitas Siliwangi sebagai himpunan mahasiswa yang
+                        profesional, inovatif, dan berdampak — mampu mencetak generasi teknologi yang kompeten,
+                        kolaboratif, dan berdedikasi tinggi terhadap pengembangan ilmu dan masyarakat.
+                    </p>
+                </div>
+                <div class="vm-card fade-up" style="transition-delay:.1s">
+                    <div class="vm-icon">🚀</div>
+                    <h3>Misi</h3>
+                    <ul>
+                        <li>Meningkatkan kualitas akademik dan kompetensi teknis mahasiswa Informatika</li>
+                        <li>Membangun budaya riset, inovasi, dan kewirausahaan digital di lingkungan kampus</li>
+                        <li>Menjalin kerja sama strategis dengan industri teknologi dan komunitas eksternal</li>
+                        <li>Menciptakan lingkungan organisasi yang inklusif, demokratis, dan bertanggung jawab</li>
+                        <li>Berkontribusi aktif dalam kegiatan sosial dan pengabdian kepada masyarakat</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="struktur" id="struktur">
+        <div class="container">
+            <div class="struktur-header fade-up">
+                <div class="section-label">Kepengurusan 2025/2026</div>
+                <h2 class="section-title">Struktur <em>Organisasi</em></h2>
+                <p
+                    style="color:var(--gray);margin-top:12px;max-width:520px;margin-left:auto;margin-right:auto;line-height:1.7;">
+                    Digerakkan oleh mahasiswa, untuk mahasiswa. Setiap jabatan membawa tanggung jawab nyata.
+                </p>
+            </div>
+
+            <div class="org-chart">
+                <!-- Ketua -->
+                <div class="org-row">
+                    <div class="org-card highlight fade-up">
+                        <div class="org-avatar">
+                            <img src="assets/ohyul.jpg" alt="Ahmad Fauzi"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='👑';" />
+                        </div>
+                        <div class="org-role">Ketua Umum</div>
+                        <div class="org-name">Ahmad Fauzi</div>
+                    </div>
+                </div>
+                <div class="connector"></div>
+                <!-- Wakil, Sekretaris, Bendahara -->
+                <div class="org-row fade-up" style="gap:16px;">
+                    <div class="org-card">
+                        <div class="org-avatar">
+                            <img src="assets/jiwoo.jpg" alt="Siti Rahma"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='🤝';" />
+                        </div>
+                        <div class="org-role">Wakil Ketua</div>
+                        <div class="org-name">Siti Rahma</div>
+                    </div>
+                    <div class="org-card">
+                        <div class="org-avatar">
+                            <img src="assets/ryul.jpg" alt="Budi Santoso"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='📋';" />
+                        </div>
+                        <div class="org-role">Sekretaris</div>
+                        <div class="org-name">Budi Santoso</div>
+                    </div>
+                    <div class="org-card">
+                        <div class="org-avatar">
+                            <img src="assets/carmen.jpg" alt="Rina Dewi"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='💰';" />
+                        </div>
+                        <div class="org-role">Bendahara</div>
+                        <div class="org-name">Rina Dewi</div>
+                    </div>
+                </div>
+                <div class="connector"></div>
+                <!-- Divisi -->
+                <div class="org-row fade-up" style="gap:12px;flex-wrap:wrap;">
+                    <div class="org-card" style="min-width:140px;">
+                        <div class="org-avatar">
+                            <img src="assets/woojin.jpg" alt="Rizky Ananda"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='💻';" />
+                        </div>
+                        <div class="org-role">Divisi IT</div>
+                        <div class="org-name">Rizky Ananda</div>
+                    </div>
+                    <div class="org-card" style="min-width:140px;">
+                        <div class="org-avatar">
+                            <img src="assets/ana.jpg" alt="Mega Putri"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='📣';" />
+                        </div>
+                        <div class="org-role">Humas</div>
+                        <div class="org-name">Mega Putri</div>
+                    </div>
+                    <div class="org-card" style="min-width:140px;">
+                        <div class="org-avatar">
+                            <img src="assets/louis.jpg" alt="Dimas Arya"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='🎓';" />
+                        </div>
+                        <div class="org-role">Akademik</div>
+                        <div class="org-name">Dimas Arya</div>
+                    </div>
+                    <div class="org-card" style="min-width:140px;">
+                        <div class="org-avatar">
+                            <img src="assets/yeon.jpg" alt="Intan Sari"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='🎨';" />
+                        </div>
+                        <div class="org-role">Kreatif</div>
+                        <div class="org-name">Intan Sari</div>
+                    </div>
+                    <div class="org-card" style="min-width:140px;">
+                        <div class="org-avatar">
+                            <img src="assets/yuha.jpg" alt="Sinta Larasati"
+                                style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerHTML='⚽';" />
+                        </div>
+                        <div class="org-role">Minat Bakat</div>
+                        <div class="org-name">Sinta Larasati</div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </section>
+
+    <section class="proker" id="proker">
+        <div class="container">
+            <div class="proker-header fade-up">
+                <div class="section-label">Unggulan 2025/2026</div>
+                <h2 class="section-title" style="color:var(--white);">Program Kerja <em
+                        style="color:var(--sky);">Kami</em></h2>
+            </div>
+            <div class="proker-grid">
+                <div class="proker-card fade-up">
+                    <div class="proker-icon">🖥️</div>
+                    <h3>IF Hackathon 2026</h3>
+                    <p>Kompetisi pemrograman 24 jam yang terbuka untuk mahasiswa Informatika dan jurusan terkait. Tema:
+                        solusi teknologi untuk masalah lokal Tasikmalaya.</p>
+                    <div class="proker-tag">Divisi IT</div>
+                </div>
+                <div class="proker-card fade-up" style="transition-delay:.1s">
+                    <div class="proker-icon">📚</div>
+                    <h3>Study Group & Mentoring</h3>
+                    <p>Program belajar bersama mingguan dengan mentor dari mahasiswa senior dan alumni. Topik meliputi
+                        algoritma, web dev, data science, dan keamanan siber.</p>
+                    <div class="proker-tag">Akademik</div>
+                </div>
+                <div class="proker-card fade-up" style="transition-delay:.2s">
+                    <div class="proker-icon">🤝</div>
+                    <h3>Industry Connect</h3>
+                    <p>Sesi talkshow dan kunjungan industri bersama perusahaan teknologi terkemuka. Membuka peluang
+                        magang, rekrutmen, dan kolaborasi proyek nyata.</p>
+                    <div class="proker-tag">Humas</div>
+                </div>
+                <div class="proker-card fade-up" style="transition-delay:.05s">
+                    <div class="proker-icon">🏆</div>
+                    <h3>PORSENI Informatika</h3>
+                    <p>Pekan olahraga dan seni tahunan yang mempererat tali persaudaraan mahasiswa Informatika melalui
+                        kompetisi dan pertunjukan kreatif antar angkatan.</p>
+                    <div class="proker-tag">Minat Bakat</div>
+                </div>
+                <div class="proker-card fade-up" style="transition-delay:.15s">
+                    <div class="proker-icon">🌍</div>
+                    <h3>IF Mengabdi</h3>
+                    <p>Program pengabdian masyarakat berbasis teknologi — digitalisasi UMKM, pelatihan komputer untuk
+                        warga, dan pembuatan website gratis bagi komunitas lokal.</p>
+                    <div class="proker-tag">Sosial</div>
+                </div>
+                <div class="proker-card fade-up" style="transition-delay:.25s">
+                    <div class="proker-icon">🎨</div>
+                    <h3>Creative Design Camp</h3>
+                    <p>Workshop intensif UI/UX, desain grafis, dan konten digital. Peserta mendapatkan sertifikat dan
+                        portofolio siap pakai untuk memasuki dunia kerja.</p>
+                    <div class="proker-tag">Kreatif</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prestasi" id="prestasi">
+        <div class="container">
+            <div class="prestasi-header fade-up">
+                <div class="section-label">Pencapaian</div>
+                <h2 class="section-title">Prestasi & <em>Penghargaan</em></h2>
+                <p
+                    style="color:var(--gray);margin-top:12px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7;">
+                    Kebanggaan mahasiswa Informatika Unsil di berbagai ajang kompetisi nasional.
+                </p>
+            </div>
+            <div class="prestasi-grid">
+                <div class="prestasi-card fade-up">
+                    <div class="prestasi-thumb bg-1">🥇</div>
+                    <div class="prestasi-body">
+                        <h4>Juara 1 Hackathon Nasional</h4>
+                        <p>Gemastik XVII — Kategori Pengembangan Aplikasi</p>
+                        <div class="prestasi-year">2024</div>
+                    </div>
+                </div>
+                <div class="prestasi-card fade-up" style="transition-delay:.1s">
+                    <div class="prestasi-thumb bg-2">🥈</div>
+                    <div class="prestasi-body">
+                        <h4>Runner-Up Competitive Programming</h4>
+                        <p>ICPC Regional Asia Jakarta — Tim 3 anggota</p>
+                        <div class="prestasi-year">2024</div>
+                    </div>
+                </div>
+                <div class="prestasi-card fade-up" style="transition-delay:.2s">
+                    <div class="prestasi-thumb bg-3">🏅</div>
+                    <div class="prestasi-body">
+                        <h4>Best Paper Award</h4>
+                        <p>Konferensi Nasional Sistem Informasi (KNSI)</p>
+                        <div class="prestasi-year">2025</div>
+                    </div>
+                </div>
+                <div class="prestasi-card fade-up" style="transition-delay:.3s">
+                    <div class="prestasi-thumb bg-4">🌟</div>
+                    <div class="prestasi-body">
+                        <h4>Hima Terbaik Tingkat Fakultas</h4>
+                        <p>Penghargaan dari Fakultas Teknik Universitas Siliwangi</p>
+                        <div class="prestasi-year">2025</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="join" id="bergabung">
+        <div class="container">
+            <div class="join-inner fade-up">
+                <div class="section-label" style="color:rgba(255,255,255,.6);justify-content:center;display:flex;">
+                    Rekrutmen Anggota Baru</div>
+                <h2>Siap Jadi Bagian dari<br />HIMA Informatika?</h2>
+                <p>
+                    Bergabunglah dengan komunitas mahasiswa Informatika yang dinamis dan berprestasi.
+                    Kembangkan skill, perluas jaringan, dan ciptakan dampak nyata bersama kami.
+                </p>
+                <div class="join-buttons">
+                    <a href="#" class="btn btn-white">📝 Daftar Sekarang</a>
+                    <a href="#" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4);">📞 Hubungi
+                        Kami</a>
+                </div>
+                <div class="join-badges">
+                    <div class="badge"><span>✅</span> Terbuka untuk semua mahasiswa Informatika</div>
+                    <div class="badge"><span>✅</span> Gratis & tanpa syarat IPK minimum</div>
+                    <div class="badge"><span>✅</span> Dapatkan sertifikat organisasi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                <div class="nav-logo">
+                    <img src="logo himpunan.jpg" alt="HIMA Informatika logo featuring a stylized blue building with white circular emblem on white background, representing the student organization at Universitas Siliwangi" style="width:44px;height:44px;border-radius:50%;object-fit:cover;" onerror="this.style.display='none';this.parentElement.innerText='HI';" />
+                </div>                    
+                <div class="logo-text">
+                        HIMA Informatika
+                        <small>Universitas Siliwangi</small>
+                    </div>
+                </div>
+                <p>Himpunan Mahasiswa Informatika Unsil — bergerak bersama, bertumbuh bersama, berdampak bersama.</p>
+                <div class="socials">
+                    <a href="#" class="social-btn" title="Instagram">📸</a>
+                    <a href="#" class="social-btn" title="YouTube">▶️</a>
+                    <a href="#" class="social-btn" title="LinkedIn">💼</a>
+                    <a href="#" class="social-btn" title="GitHub">🐙</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#visi-misi">Visi & Misi</a></li>
+                    <li><a href="#struktur">Struktur Organisasi</a></li>
+                    <li><a href="#proker">Program Kerja</a></li>
+                    <li><a href="#prestasi">Prestasi</a></li>
+                    <li><a href="#bergabung">Bergabung</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Program Kerja</h4>
+                <ul>
+                    <li><a href="#">IF Hackathon</a></li>
+                    <li><a href="#">Study Group</a></li>
+                    <li><a href="#">Industry Connect</a></li>
+                    <li><a href="#">PORSENI</a></li>
+                    <li><a href="#">IF Mengabdi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <ul>
+                    <li><a href="#">📍 Gedung Informatika, Unsil</a></li>
+                    <li><a href="#">✉️ himainformatika@unsil.ac.id</a></li>
+                    <li><a href="#">📸 @himainformatika_unsil</a></li>
+                    <li><a href="#">🌐 if.unsil.ac.id</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 HIMA Informatika Universitas Siliwangi. All rights reserved.</span>
+            <span>Dibuat dengan ❤️ oleh Tim Kreatif HIMA IF Unsil</span>
+        </div>
+    </footer>
+
+    <!DOCTYPE html>
+    <html lang="id">
+    
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>HIMA Informatika – Universitas Siliwangi</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+            rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    
+    <body>
+    
+        <!-- ── NAV ──────────────────────────────────────── -->
+        <nav id="navbar">
+            <div class="nav-inner">
+                <div class="nav-brand">
+                    <div class="nav-logo">
+                        <img src="logo.jpg" alt="Logo HIMA Informatika"
+                            style="width:44px;height:44px;border-radius:50%;object-fit:cover;"
+                            onerror="this.style.display='none';this.parentElement.innerText='HI';" />
+                    </div>
+                    <div class="nav-name">
+                        HIMA Informatika
+                        <span>Universitas Siliwangi</span>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="#visi-misi">Visi & Misi</a>
+                    <a href="#struktur">Struktur</a>
+                    <a href="#proker">Proker</a>
+                    <a href="#prestasi">Prestasi</a>
+                    <a href="#bergabung">Bergabung</a>
+                </div>
+                <div class="nav-cta">
+                    <a href="#bergabung" class="btn btn-outline" style="padding:8px 20px;font-size:.82rem;">Daftar
+                        Anggota</a>
+                </div>
+                <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#visi-misi" onclick="closeMenu()">Visi & Misi</a>
+                <a href="#struktur" onclick="closeMenu()">Struktur Organisasi</a>
+                <a href="#proker" onclick="closeMenu()">Program Kerja</a>
+                <a href="#prestasi" onclick="closeMenu()">Prestasi</a>
+                <a href="#bergabung" onclick="closeMenu()">Bergabung</a>
+            </div>
+        </nav>
+    
+        <!-- ── HERO ──────────────────────────────────────── -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-eyebrow">Himpunan Mahasiswa Aktif 2025/2026</div>
+                        <h1>
+                            Bersama Membangun<br />
+                            <em>Generasi Digital</em><br />
+                            yang Unggul
+                        </h1>
+                        <p class="hero-sub">
+                            HIMA Informatika Universitas Siliwangi adalah wadah pengembangan diri mahasiswa
+                            Informatika yang berfokus pada kolaborasi, inovasi, dan kontribusi nyata bagi masyarakat.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#proker" class="btn btn-primary">Lihat Program Kerja</a>
+                            <a href="#bergabung" class="btn btn-outline"
+                                style="color:#fff;border-color:rgba(255,255,255,.4);">Bergabung Sekarang</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-card">
+                                <div class="stat-number">350+</div>
+                                <div class="stat-label">Anggota Aktif</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">20+</div>
+                                <div class="stat-label">Program Kerja</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Prestasi</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div style="position:relative;display:flex;align-items:center;justify-content:center;">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="hero-emblem">
+                                <img src="logo.jpg" alt="Logo HIMA Informatika"
+                                    style="width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.2);"
+                                    onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+                                <div style="display:none;">
+                                    <div class="emblem-icon">💻</div>
+                                </div>
+                                <div class="emblem-text">HIMA IF</div>
+                                <div class="emblem-sub">UNSIL · EST. 2003</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ── VISI MISI ──────────────────────────────────── -->
+        <section class="visi-misi" id="visi-misi">
+            <div class="container">
+                <div class="section-label">Identitas Organisasi</div>
+                <h2 class="section-title">Visi & <em>Misi</em> Kami</h2>
+                <div class="vm-grid">
+                    <div class="vm-card fade-up">
+                        <div class="vm-icon">🎯</div>
+                        <h3>Visi</h3>
+                        <p>
+                            Menjadikan HIMA Informatika Universitas Siliwangi sebagai himpunan mahasiswa yang
+                            profesional, inovatif, dan berdampak — mampu mencetak generasi teknologi yang kompeten,
+                            kolaboratif, dan berdedikasi tinggi terhadap pengembangan ilmu dan masyarakat.
+                        </p>
+                    </div>
+                    <div class="vm-card fade-up" style="transition-delay:.1s">
+                        <div class="vm-icon">🚀</div>
+                        <h3>Misi</h3>
+                        <ul>
+                            <li>Meningkatkan kualitas akademik dan kompetensi teknis mahasiswa Informatika</li>
+                            <li>Membangun budaya riset, inovasi, dan kewirausahaan digital di lingkungan kampus</li>
+                            <li>Menjalin kerja sama strategis dengan industri teknologi dan komunitas eksternal</li>
+                            <li>Menciptakan lingkungan organisasi yang inklusif, demokratis, dan bertanggung jawab</li>
+                            <li>Berkontribusi aktif dalam kegiatan sosial dan pengabdian kepada masyarakat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ── STRUKTUR ORGANISASI ────────────────────────── -->
+        <section class="struktur" id="struktur">
+            <div class="container">
+                <div class="struktur-header fade-up">
+                    <div class="section-label">Kepengurusan 2025/2026</div>
+                    <h2 class="section-title">Struktur <em>Organisasi</em></h2>
+                    <p
+                        style="color:var(--gray);margin-top:12px;max-width:520px;margin-left:auto;margin-right:auto;line-height:1.7;">
+                        Digerakkan oleh mahasiswa, untuk mahasiswa. Setiap jabatan membawa tanggung jawab nyata.
+                    </p>
+                </div>
+    
+                <div class="org-chart">
+                    <!-- Ketua -->
+                    <div class="org-row">
+                        <div class="org-card highlight fade-up">
+                            <div class="org-avatar">
+                                <img src="assets/ohyul.jpg" alt="Ahmad Fauzi"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='👑';" />
+                            </div>
+                            <div class="org-role">Ketua Umum</div>
+                            <div class="org-name">Ahmad Fauzi</div>
+                        </div>
+                    </div>
+                    <div class="connector"></div>
+                    <!-- Wakil, Sekretaris, Bendahara -->
+                    <div class="org-row fade-up" style="gap:16px;">
+                        <div class="org-card">
+                            <div class="org-avatar">
+                                <img src="assets/jiwoo.jpg" alt="Siti Rahma"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='🤝';" />
+                            </div>
+                            <div class="org-role">Wakil Ketua</div>
+                            <div class="org-name">Siti Rahma</div>
+                        </div>
+                        <div class="org-card">
+                            <div class="org-avatar">
+                                <img src="assets/ryul.jpg" alt="Budi Santoso"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='📋';" />
+                            </div>
+                            <div class="org-role">Sekretaris</div>
+                            <div class="org-name">Budi Santoso</div>
+                        </div>
+                        <div class="org-card">
+                            <div class="org-avatar">
+                                <img src="assets/carmen.jpg" alt="Rina Dewi"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='💰';" />
+                            </div>
+                            <div class="org-role">Bendahara</div>
+                            <div class="org-name">Rina Dewi</div>
+                        </div>
+                    </div>
+                    <div class="connector"></div>
+                    <!-- Divisi -->
+                    <div class="org-row fade-up" style="gap:12px;flex-wrap:wrap;">
+                        <div class="org-card" style="min-width:140px;">
+                            <div class="org-avatar">
+                                <img src="assets/woojin.jpg" alt="Rizky Ananda"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='💻';" />
+                            </div>
+                            <div class="org-role">Divisi IT</div>
+                            <div class="org-name">Rizky Ananda</div>
+                        </div>
+                        <div class="org-card" style="min-width:140px;">
+                            <div class="org-avatar">
+                                <img src="assets/ana.jpg" alt="Mega Putri"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='📣';" />
+                            </div>
+                            <div class="org-role">Humas</div>
+                            <div class="org-name">Mega Putri</div>
+                        </div>
+                        <div class="org-card" style="min-width:140px;">
+                            <div class="org-avatar">
+                                <img src="assets/louis.jpg" alt="Dimas Arya"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='🎓';" />
+                            </div>
+                            <div class="org-role">Akademik</div>
+                            <div class="org-name">Dimas Arya</div>
+                        </div>
+                        <div class="org-card" style="min-width:140px;">
+                            <div class="org-avatar">
+                                <img src="assets/yeon.jpg" alt="Intan Sari"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='🎨';" />
+                            </div>
+                            <div class="org-role">Kreatif</div>
+                            <div class="org-name">Intan Sari</div>
+                        </div>
+                        <div class="org-card" style="min-width:140px;">
+                            <div class="org-avatar">
+                                <img src="assets/yuha.jpg" alt="Sinta Larasati"
+                                    style="width:52px;height:52px;border-radius:50%;object-fit:cover;"
+                                    onerror="this.style.display='none';this.parentElement.innerHTML='⚽';" />
+                            </div>
+                            <div class="org-role">Minat Bakat</div>
+                            <div class="org-name">Sinta Larasati</div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </section>
+    
+        <!-- ── PROKER ──────────────────────────────────────── -->
+        <section class="proker" id="proker">
+            <div class="container">
+                <div class="proker-header fade-up">
+                    <div class="section-label">Unggulan 2025/2026</div>
+                    <h2 class="section-title" style="color:var(--white);">Program Kerja <em
+                            style="color:var(--sky);">Kami</em></h2>
+                </div>
+                <div class="proker-grid">
+                    <div class="proker-card fade-up">
+                        <div class="proker-icon">🖥️</div>
+                        <h3>IF Hackathon 2026</h3>
+                        <p>Kompetisi pemrograman 24 jam yang terbuka untuk mahasiswa Informatika dan jurusan terkait. Tema:
+                            solusi teknologi untuk masalah lokal Tasikmalaya.</p>
+                        <div class="proker-tag">Divisi IT</div>
+                    </div>
+                    <div class="proker-card fade-up" style="transition-delay:.1s">
+                        <div class="proker-icon">📚</div>
+                        <h3>Study Group & Mentoring</h3>
+                        <p>Program belajar bersama mingguan dengan mentor dari mahasiswa senior dan alumni. Topik meliputi
+                            algoritma, web dev, data science, dan keamanan siber.</p>
+                        <div class="proker-tag">Akademik</div>
+                    </div>
+                    <div class="proker-card fade-up" style="transition-delay:.2s">
+                        <div class="proker-icon">🤝</div>
+                        <h3>Industry Connect</h3>
+                        <p>Sesi talkshow dan kunjungan industri bersama perusahaan teknologi terkemuka. Membuka peluang
+                            magang, rekrutmen, dan kolaborasi proyek nyata.</p>
+                        <div class="proker-tag">Humas</div>
+                    </div>
+                    <div class="proker-card fade-up" style="transition-delay:.05s">
+                        <div class="proker-icon">🏆</div>
+                        <h3>PORSENI Informatika</h3>
+                        <p>Pekan olahraga dan seni tahunan yang mempererat tali persaudaraan mahasiswa Informatika melalui
+                            kompetisi dan pertunjukan kreatif antar angkatan.</p>
+                        <div class="proker-tag">Minat Bakat</div>
+                    </div>
+                    <div class="proker-card fade-up" style="transition-delay:.15s">
+                        <div class="proker-icon">🌍</div>
+                        <h3>IF Mengabdi</h3>
+                        <p>Program pengabdian masyarakat berbasis teknologi — digitalisasi UMKM, pelatihan komputer untuk
+                            warga, dan pembuatan website gratis bagi komunitas lokal.</p>
+                        <div class="proker-tag">Sosial</div>
+                    </div>
+                    <div class="proker-card fade-up" style="transition-delay:.25s">
+                        <div class="proker-icon">🎨</div>
+                        <h3>Creative Design Camp</h3>
+                        <p>Workshop intensif UI/UX, desain grafis, dan konten digital. Peserta mendapatkan sertifikat dan
+                            portofolio siap pakai untuk memasuki dunia kerja.</p>
+                        <div class="proker-tag">Kreatif</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ── PRESTASI ────────────────────────────────────── -->
+        <section class="prestasi" id="prestasi">
+            <div class="container">
+                <div class="prestasi-header fade-up">
+                    <div class="section-label">Pencapaian</div>
+                    <h2 class="section-title">Prestasi & <em>Penghargaan</em></h2>
+                    <p
+                        style="color:var(--gray);margin-top:12px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7;">
+                        Kebanggaan mahasiswa Informatika Unsil di berbagai ajang kompetisi nasional.
+                    </p>
+                </div>
+                <div class="prestasi-grid">
+                    <div class="prestasi-card fade-up">
+                        <div class="prestasi-thumb bg-1">🥇</div>
+                        <div class="prestasi-body">
+                            <h4>Juara 1 Hackathon Nasional</h4>
+                            <p>Gemastik XVII — Kategori Pengembangan Aplikasi</p>
+                            <div class="prestasi-year">2024</div>
+                        </div>
+                    </div>
+                    <div class="prestasi-card fade-up" style="transition-delay:.1s">
+                        <div class="prestasi-thumb bg-2">🥈</div>
+                        <div class="prestasi-body">
+                            <h4>Runner-Up Competitive Programming</h4>
+                            <p>ICPC Regional Asia Jakarta — Tim 3 anggota</p>
+                            <div class="prestasi-year">2024</div>
+                        </div>
+                    </div>
+                    <div class="prestasi-card fade-up" style="transition-delay:.2s">
+                        <div class="prestasi-thumb bg-3">🏅</div>
+                        <div class="prestasi-body">
+                            <h4>Best Paper Award</h4>
+                            <p>Konferensi Nasional Sistem Informasi (KNSI)</p>
+                            <div class="prestasi-year">2025</div>
+                        </div>
+                    </div>
+                    <div class="prestasi-card fade-up" style="transition-delay:.3s">
+                        <div class="prestasi-thumb bg-4">🌟</div>
+                        <div class="prestasi-body">
+                            <h4>Hima Terbaik Tingkat Fakultas</h4>
+                            <p>Penghargaan dari Fakultas Teknik Universitas Siliwangi</p>
+                            <div class="prestasi-year">2025</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ── JOIN / CTA ─────────────────────────────────── -->
+        <section class="join" id="bergabung">
+            <div class="container">
+                <div class="join-inner fade-up">
+                    <div class="section-label" style="color:rgba(255,255,255,.6);justify-content:center;display:flex;">
+                        Rekrutmen Anggota Baru</div>
+                    <h2>Siap Jadi Bagian dari<br />HIMA Informatika?</h2>
+                    <p>
+                        Bergabunglah dengan komunitas mahasiswa Informatika yang dinamis dan berprestasi.
+                        Kembangkan skill, perluas jaringan, dan ciptakan dampak nyata bersama kami.
+                    </p>
+                    <div class="join-buttons">
+                        <a href="#" class="btn btn-white">📝 Daftar Sekarang</a>
+                        <a href="#" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4);">📞 Hubungi
+                            Kami</a>
+                    </div>
+                    <div class="join-badges">
+                        <div class="badge"><span>✅</span> Terbuka untuk semua mahasiswa Informatika</div>
+                        <div class="badge"><span>✅</span> Gratis & tanpa syarat IPK minimum</div>
+                        <div class="badge"><span>✅</span> Dapatkan sertifikat organisasi</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ── FOOTER ─────────────────────────────────────── -->
+        <footer>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="logo-box">
+                            <img src="/assets/logo himpunan.jpg" alt="Logo HIMA Informatika"
+                                style="width:40px;height:40px;border-radius:8px;object-fit:cover;"
+                                onerror="this.style.display='none';this.parentElement.innerText='HI';" />
+                        </div>
+                        <div class="logo-text">
+                            HIMA Informatika
+                            <small>Universitas Siliwangi</small>
+                        </div>
+                    </div>
+                    <p>Himpunan Mahasiswa Informatika Unsil — bergerak bersama, bertumbuh bersama, berdampak bersama.</p>
+                    <div class="socials">
+                        <a href="#" class="social-btn" title="Instagram">📸</a>
+                        <a href="#" class="social-btn" title="YouTube">▶️</a>
+                        <a href="#" class="social-btn" title="LinkedIn">💼</a>
+                        <a href="#" class="social-btn" title="GitHub">🐙</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#visi-misi">Visi & Misi</a></li>
+                        <li><a href="#struktur">Struktur Organisasi</a></li>
+                        <li><a href="#proker">Program Kerja</a></li>
+                        <li><a href="#prestasi">Prestasi</a></li>
+                        <li><a href="#bergabung">Bergabung</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Program Kerja</h4>
+                    <ul>
+                        <li><a href="#">IF Hackathon</a></li>
+                        <li><a href="#">Study Group</a></li>
+                        <li><a href="#">Industry Connect</a></li>
+                        <li><a href="#">PORSENI</a></li>
+                        <li><a href="#">IF Mengabdi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><a href="#">📍 Gedung Informatika, Unsil</a></li>
+                        <li><a href="#">✉️ <span class="__cf_email__"
+                                    data-cfemail="721a1b1f131b1c141d001f13061b191332071c011b1e5c13115c1b16">[email&#160;protected]</span></a>
+                        </li>
+                        <li><a href="#">📸 @himainformatika_unsil</a></li>
+                        <li><a href="#">🌐 if.unsil.ac.id</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 HIMA Informatika Universitas Siliwangi. All rights reserved.</span>
+                <span>Dibuat dengan ❤️ oleh Tim Kreatif HIMA IF Unsil</span>
+            </div>
+        </footer>
+            <script src="hmif.js"></script>
+</body>
+
+</html>
